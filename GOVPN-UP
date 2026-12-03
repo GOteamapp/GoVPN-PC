@@ -1,1 +1,7 @@
-UPDATE VPN
+{
+  "forceUpdate": true,
+  "latestVersion": "2.1",
+  "title": "تحديث إجباري متوفر",
+  "message": "يتوفر إصدار جديد من GO TUNNEL PC. تم إيقاف هذا الإصدار ويجب تحميل التحديث للاستمرار.",
+  "downloadUrl": "https://t.me/GOTEAMAPP"
+}
