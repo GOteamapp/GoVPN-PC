@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "maxPerDay": 3,
+  "maxPerDay": 300,
   "title": "إعلان ممول",
   "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoRlIdXeboa3cfH4o4g3z1u3BfjkI_s_MqIgM7-kIICoe0UC147m1Un3s9&s=10",
   "html": "",
