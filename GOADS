@@ -7,6 +7,7 @@
   "targetUrl": "https://t.me/GOTEAMAPP",
   "buttonText": "زيارة الرابط",
   "closeDelaySeconds": 5,
+
   "bannerEnabled": true,
   "bannerImageUrl": "",
   "bannerText": "إعلان ثابت: اشترك الآن في قناتنا GO TEAM APP",
