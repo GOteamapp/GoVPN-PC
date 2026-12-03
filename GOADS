@@ -5,7 +5,7 @@
 
   "_شرح_1_إعلان_الفتح": "يظهر عند فتح التطبيق (enabled: true لتفعيله / false لإخفائه، maxPerDay: عدد مرات الظهور في اليوم)",
   "enabled": true,
-  "maxPerDay": 3,
+  "maxPerDay": 33,
   "rotationMode": "sequential",
   "startupAds": [
     {
