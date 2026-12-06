@@ -5,17 +5,17 @@
   "startupAds": [
     {
       "_شرح": "يمكنك استخدام imageUrl لصورة أو html لكود HTML مخصص، و closeDelaySeconds ثواني انتظار زر الإغلاق",
-      "title": "GOAds",
+      "title": "GOADS",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoRlIdXeboa3cfH4o4g3z1u3BfjkI_s_MqIgM7-kIICoe0UC147m1Un3s9&s=10",
       "html": "",
       "targetUrl": "https://t.me/GOTEAMAPP",
-      "buttonText": "اضف اعلانك الآن",
+      "buttonText": "افتح الآن",
       "closeDelaySeconds": 5
     },
     {
-      "title": "GOAds",
+      "title": "GOADS",
       "imageUrl": "",
-      "html": "<h1>اضف اعلانك معنا</h1>\n<p>زيارات حقيقية</p>\n\n<p>اشترك الآن</p>\n",
+      "html": "<h3>عرض خاص</h3><p>اشترك الآن</p>",
       "targetUrl": "https://t.me/GOTEAMAPP",
       "buttonText": "المزيد",
       "closeDelaySeconds": 4
@@ -42,11 +42,11 @@
   "postConnectRotationMode": "sequential",
   "postConnectAds": [
     {
-      "title": "اضف اعلانك هنا",
+      "title": "GOADS",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWEAvbx_SbXiEm7HlsjuwhxZOBa2v7OtVQNQM6zFF&s=10",
       "html": "",
       "targetUrl": "https://t.me/GOTEAMAPP",
-      "buttonText": "اطلبه الان",
+      "buttonText": "زيارة الرابط",
       "closeDelaySeconds": 5
     },
     {
@@ -54,7 +54,7 @@
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWEAvbx_SbXiEm7HlsjuwhxZOBa2v7OtVQNQM6zFF&s=10",
       "html": "",
       "targetUrl": "https://t.me/GOTEAMAPP",
-      "buttonText": "HP+.I الآن",
+      "buttonText": "اشترك الآن",
       "closeDelaySeconds": 3
     }
   ]
