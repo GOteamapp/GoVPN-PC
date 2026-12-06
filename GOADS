@@ -1,69 +1,60 @@
-
-
 {
-  "_شرح_عام": "ملف التحكم في إعلانات GO TUNNEL PC — أوضاع التبديل: sequential للتناوب بالترتيب، random للاختيار العشوائي",
-
-  "_شرح_1_إعلان_الفتح": "يظهر عند فتح التطبيق (enabled: true لتفعيله / false لإخفائه، maxPerDay: عدد مرات الظهور في اليوم)",
   "enabled": true,
   "maxPerDay": 33,
   "rotationMode": "sequential",
   "startupAds": [
     {
       "_شرح": "يمكنك استخدام imageUrl لصورة أو html لكود HTML مخصص، و closeDelaySeconds ثواني انتظار زر الإغلاق",
-      "title": "إعلان الفتح 1",
+      "title": "GOAds",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoRlIdXeboa3cfH4o4g3z1u3BfjkI_s_MqIgM7-kIICoe0UC147m1Un3s9&s=10",
       "html": "",
       "targetUrl": "https://t.me/GOTEAMAPP",
-      "buttonText": "افتح الآن",
+      "buttonText": "اضف اعلانك الآن",
       "closeDelaySeconds": 5
     },
     {
-      "title": "إعلان الفتح 2",
+      "title": "GOAds",
       "imageUrl": "",
-      "html": "<h3>عرض خاص</h3><p>اشترك الآن</p>",
+      "html": "<h1>اضف اعلانك معنا</h1>\n<p>زيارات حقيقية</p>\n\n<p>اشترك الآن</p>\n",
       "targetUrl": "https://t.me/GOTEAMAPP",
       "buttonText": "المزيد",
       "closeDelaySeconds": 4
     }
   ],
-
-  "_شرح_2_الإعلان_الثابت": "يظهر أسفل الصفحة الرئيسية (bannerEnabled: true للإظهار / false للإخفاء، يدعم text أو imageUrl أو html)",
   "bannerEnabled": true,
   "bannerRotationMode": "random",
   "bannerAds": [
     {
-      "text": "إعلان ثابت 1 — تابع قناة GO TEAM APP",
+      "text": "GOADS",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWEAvbx_SbXiEm7HlsjuwhxZOBa2v7OtVQNQM6zFF&s=10",
       "html": "",
       "targetUrl": "https://t.me/GOTEAMAPP"
     },
     {
-      "text": "",
+      "text": "GOADS",
       "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWEAvbx_SbXiEm7HlsjuwhxZOBa2v7OtVQNQM6zFF&s=10",
       "html": "",
       "targetUrl": "https://t.me/GOTEAMAPP"
     }
   ],
-
-  "_شرح_3_إعلان_بعد_الاتصال": "يظهر كمنبثقة فور نجاح الاتصال (postConnectEnabled: true لتفعيله / false لإخفائه)",
   "postConnectEnabled": true,
   "postConnectMaxPerDay": 5,
   "postConnectRotationMode": "sequential",
   "postConnectAds": [
     {
-      "title": "إعلان بعد الاتصال 1",
-      "imageUrl": "https://example.com/after1.png",
+      "title": "اضف اعلانك هنا",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWEAvbx_SbXiEm7HlsjuwhxZOBa2v7OtVQNQM6zFF&s=10",
       "html": "",
       "targetUrl": "https://t.me/GOTEAMAPP",
-      "buttonText": "زيارة الرابط",
+      "buttonText": "اطلبه الان",
       "closeDelaySeconds": 5
     },
     {
-      "title": "إعلان بعد الاتصال 2",
-      "imageUrl": "https://example.com/after2.png",
+      "title": "GOADS",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWEAvbx_SbXiEm7HlsjuwhxZOBa2v7OtVQNQM6zFF&s=10",
       "html": "",
       "targetUrl": "https://t.me/GOTEAMAPP",
-      "buttonText": "اشترك الآن",
+      "buttonText": "HP+.I الآن",
       "closeDelaySeconds": 3
     }
   ]
