@@ -1,13 +1,40 @@
 {
   "enabled": true,
   "maxPerDay": 3,
-  "rotationMode": "sequential",
-  "startupAds": [],
+  "rotationMode": "random",
+  "startupAds": [
+    {
+      "title": "GoAds",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRCOr16n2Oga_vq7fvgAVGJHsl4V4zTQ-FcTZSbREcd4VgnGlShflZrtAn&s=10",
+      "html": "",
+      "targetUrl": "https://t.me/GoTeamApp",
+      "buttonText": "تابعنا",
+      "closeDelaySeconds": 5
+    }
+  ],
   "bannerEnabled": true,
   "bannerRotationMode": "random",
-  "bannerAds": [],
+  "bannerAds": [
+    {
+      "title": "GoAds",
+      "imageUrl": "https://wpquads.com/wp-content/uploads/2016/10/Leaderboard-728x90.png",
+      "html": "",
+      "targetUrl": "https://t.me/GoTeamApp",
+      "buttonText": "تابعنا",
+      "closeDelaySeconds": 5
+    }
+  ],
   "postConnectEnabled": true,
   "postConnectMaxPerDay": 5,
   "postConnectRotationMode": "sequential",
-  "postConnectAds": []
+  "postConnectAds": [
+    {
+      "title": "GoAds",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRCOr16n2Oga_vq7fvgAVGJHsl4V4zTQ-FcTZSbREcd4VgnGlShflZrtAn&s=10",
+      "html": "",
+      "targetUrl": "https://t.me/GoTeamApp",
+      "buttonText": "تابعنا",
+      "closeDelaySeconds": 5
+    }
+  ]
 }
