@@ -10,6 +10,14 @@
       "targetUrl": "https://t.me/GoTeamApp",
       "buttonText": "تابعنا",
       "closeDelaySeconds": 5
+    },
+    {
+      "title": "اعلان html",
+      "imageUrl": "",
+      "html": "<div style=\"width:300px;height:250px;background:linear-gradient(135deg,#0f172a,#1e293b);color:#f8fafc;border:1px solid rgba(56,189,248,0.35);border-radius:14px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;text-align:center;font-family:Tahoma,sans-serif;box-shadow:0 10px 25px rgba(0,0,0,0.35);\">\n  <span style=\"align-self:flex-start;font-size:10px;background:rgba(6,182,212,0.18);color:#67e8f9;padding:2px 8px;border-radius:999px;\">إعلان 300×250</span>\n  <div>\n    <div style=\"font-size:17px;font-weight:800;margin-bottom:6px;\">عرض خاص وتجريبي</div>\n    <div style=\"font-size:12px;color:#cbd5e1;line-height:1.5;\">إعلان تجريبي بمقاس متوسط 300×250 لاختبار العرض والنقر.</div>\n  </div>\n  <a href=\"https://t.me/GoTeamApp\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"display:block;background:linear-gradient(135deg,#06b6d4,#0284c7);color:#fff;text-decoration:none;padding:9px 12px;border-radius:10px;font-size:13px;font-weight:800;\">افتح الرابط الآن</a>\n</div>",
+      "targetUrl": "https://",
+      "buttonText": "تابعنا",
+      "closeDelaySeconds": 5
     }
   ],
   "bannerEnabled": true,
@@ -22,6 +30,14 @@
       "targetUrl": "https://t.me/GoTeamApp",
       "buttonText": "تابعنا",
       "closeDelaySeconds": 5
+    },
+    {
+      "title": "إعلان",
+      "imageUrl": "",
+      "html": "<div style=\"width:728px;max-width:100%;height:90px;background:linear-gradient(90deg,#0f172a,#172554);color:#f8fafc;border:1px solid rgba(99,102,241,0.4);border-radius:12px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:Tahoma,sans-serif;box-shadow:0 8px 20px rgba(0,0,0,0.3);\">\n  <div style=\"display:flex;align-items:center;gap:12px;min-width:0;\">\n    <span style=\"font-size:10px;background:rgba(99,102,241,0.22);color:#a5b4fc;padding:3px 8px;border-radius:999px;flex-shrink:0;\">728×90</span>\n    <div style=\"white-space:nowrap;overflow:hidden;text-overflow:ellipsis;\">\n      <strong style=\"font-size:14px;\">بنر إعلاني أفقي تجريبي</strong>\n      <span style=\"font-size:12px;color:#cbd5e1;margin-right:8px;\">مناسب للأماكن العلوية أو السفلية</span>\n    </div>\n  </div>\n  <a href=\"https://t.me/GoTeamApp\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"flex-shrink:0;background:#10b981;color:#fff;text-decoration:none;padding:8px 14px;border-radius:9px;font-size:12px;font-weight:800;\">اكتشف المزيد</a>\n</div>\n",
+      "targetUrl": "https://",
+      "buttonText": "فتح",
+      "closeDelaySeconds": 5
     }
   ],
   "postConnectEnabled": true,
@@ -33,6 +49,14 @@
       "imageUrl": "https://wpquads.com/wp-content/uploads/2016/10/Large-rectangle-336x280.png",
       "html": "",
       "targetUrl": "https://t.me/GoTeamApp",
+      "buttonText": "تابعنا",
+      "closeDelaySeconds": 5
+    },
+    {
+      "title": "إعلان متحاوب",
+      "imageUrl": "",
+      "html": "<style>\n  .demo-responsive-ad {\n    width: 100%;\n    max-width: 728px;\n    min-height: 90px;\n    background: linear-gradient(135deg, #111827, #064e3b);\n    color: #f8fafc;\n    border: 1px solid rgba(16, 185, 129, 0.4);\n    border-radius: 14px;\n    padding: 14px 18px;\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 12px;\n    font-family: Tahoma, sans-serif;\n    box-sizing: border-box;\n  }\n  .demo-responsive-ad .ad-cta {\n    background: #06b6d4;\n    color: #fff;\n    text-decoration: none;\n    padding: 9px 16px;\n    border-radius: 10px;\n    font-size: 12.5px;\n    font-weight: 800;\n    white-space: nowrap;\n  }\n  @media (max-width: 560px) {\n    .demo-responsive-ad {\n      flex-direction: column;\n      align-items: stretch;\n      text-align: center;\n    }\n    .demo-responsive-ad .ad-cta {\n      text-align: center;\n    }\n  }\n</style>\n<div class=\"demo-responsive-ad\">\n  <div>\n    <div style=\"font-size:14px;font-weight:800;margin-bottom:4px;\">إعلان متحاوب بالكامل (Responsive)</div>\n    <div style=\"font-size:12px;color:#d1fae5;\">يتغير شكله تلقائياً حسب حجم الشاشة بين الهاتف وسطح المكتب.</div>\n  </div>\n  <a href=\"https://example.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"ad-cta\">زيارة العرض</a>\n</div>",
+      "targetUrl": "https://",
       "buttonText": "تابعنا",
       "closeDelaySeconds": 5
     }
